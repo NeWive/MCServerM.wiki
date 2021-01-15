@@ -10,7 +10,7 @@
 
 > slot_index: Number type
 
-- `stop-timer`
+- `stop_timer`
 
 - `list`
 
