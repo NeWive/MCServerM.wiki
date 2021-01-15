@@ -12,7 +12,7 @@
 
 ```json
 {
-    "cmd": cmd_name,
+    "cmd": 'cmd_name',
     "args": []
 }
 ```
