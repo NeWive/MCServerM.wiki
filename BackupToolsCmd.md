@@ -4,9 +4,9 @@
 
 - `backup [tips]`
 
-- 'rollback [slot_index]'
+- `rollback [slot_index]`
 
-- 'stop-timer'
+- `stop-timer`
 
 ### JSON Format
 
