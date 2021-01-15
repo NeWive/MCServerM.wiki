@@ -12,7 +12,7 @@
 
 - `stop_timer`
 
-- `list`
+- `slot_list`
 
 ### JSON Format
 
