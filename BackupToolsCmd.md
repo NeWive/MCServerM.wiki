@@ -4,9 +4,15 @@
 
 - `backup [tips]`
 
+> tips: String type
+
 - `rollback [slot_index]`
 
+> slot_index: Number type
+
 - `stop-timer`
+
+- `list`
 
 ### JSON Format
 
