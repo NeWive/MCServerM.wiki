@@ -19,7 +19,8 @@
 ```json
 {
     "cmd": "cmd_name",
-    "args": []
+    "args": [],
+    "from": "the name of the user executing the cmd"
 }
 ```
 
