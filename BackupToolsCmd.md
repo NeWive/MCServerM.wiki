@@ -17,7 +17,9 @@
 - `gugulist`
 options: 
 > add [content]
+
 > list
+
 > done [id(int type, range from 0 to xx)]
 
 
