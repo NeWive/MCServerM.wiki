@@ -14,9 +14,7 @@
 
 - `slot_list`
 
-- `gugulist`
-
-options: 
+- `gugu`
 
 > add [content]
 
